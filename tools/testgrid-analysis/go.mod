@@ -2,7 +2,7 @@ module go.etcd.io/etcd/tools/testgrid-analysis/v3
 
 go 1.27
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/GoogleCloudPlatform/testgrid v0.0.179
@@ -18,6 +18,6 @@ require (
 	golang.org/x/net v0.63.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
-	google.golang.org/genproto/googleapis/rpc v0.0.0-20261104224025-d1e00e9f33ab // indirect
+	google.golang.org/genproto/googleapis/rpc v0.0.0-20261202194610-22e8acf14972 // indirect
 	google.golang.org/grpc v1.85.0 // indirect
 )
