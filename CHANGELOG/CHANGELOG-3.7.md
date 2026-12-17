@@ -5,6 +5,11 @@ Previous change logs can be found at [CHANGELOG-3.6](https://github.com/etcd-io/
 
 ## v3.7.6 (TBC)
 
+### etcd server
+
+- Document [in the `--bootstrap-defrag-threshold-megabytes` help text that the space it reclaims may be lost if the member later resumes from a snapshot sent by the leader](https://github.com/etcd-io/etcd/pull/23160)
+- Fix [authentication bypass where the gRPC gateway used its own client certificate's common name as the caller's identity when a request had no `Accept` header](https://github.com/etcd-io/etcd/pull/23150)
+
 ---
 
 ## v3.7.5 (2026-12-15)
